@@ -23,7 +23,7 @@ export function processWord(word, ignoredCharacted) {
 
   let result = "";
 
-  // TODO
+  // TODO123
 
   return result;
 }
